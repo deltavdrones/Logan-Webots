@@ -236,6 +236,7 @@ PROTO Logan2026 [
       }
       Solid {
         translation 0.13 0.003 0
+        rotation 0 0 1 0
         children [
           HingeJoint {
             jointParameters HingeJointParameters {
@@ -249,7 +250,7 @@ PROTO Logan2026 [
               }
             ]
             endPoint Solid {
-              rotation 1 0 0 0
+              rotation 0 1 0 1.57
               children [
                 Pose {
                   children [
